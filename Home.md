@@ -7,3 +7,4 @@ Welcome to the renderer wiki!
 * [[Martin PostgreSQL Setup]]
 * [[Serving Custom Tiles using Martin]]
 * [[Vectortile PostgreSQL Help]]
+* [[Adding Label Feature Type]]
